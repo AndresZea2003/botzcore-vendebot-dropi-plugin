@@ -1,0 +1,7 @@
+{
+	"id": "dropi",
+	"name": "Dropi",
+	"description": "Abre Dropi en Vendebot y prepara a tus bots para cotizar, tomar pedidos y hacer seguimiento en Colombia.",
+	"version": "0.1.0",
+	"apps": ["vendebot"]
+}

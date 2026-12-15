@@ -1,0 +1,3 @@
+/* La vista del navegador conserva sus estilos en la sombra de Dropi, sin depender de la hoja de Vendebot. */
+@import '../../botzcore-vendebot-navegador-plugin/src/navegador.css';
+@source '../../botzcore-vendebot-navegador-plugin/src';
